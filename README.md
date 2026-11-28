@@ -1,43 +1,27 @@
-# OpenUX Kit
+# Accessible Form Patterns
 
-An open-source collection of UI/UX design resources and accessible
-interface design guidelines.
+Forms help people provide information and complete tasks. A good form makes the next action, required information, and recovery from errors clear.
 
-## About
+## Core elements
+- **Label:** A persistent name for the field.
+- **Hint:** Optional supporting instructions.
+- **Input:** The control where information is entered.
+- **Error:** A specific explanation of what needs correction.
+- **Required indicator:** A clear indication of mandatory fields.
 
-OpenUX Kit is a design-focused initiative to make digital interfaces
-more usable, consistent, and accessible.
+## States to document
+Default, hover, focus, filled, error, disabled, and read-only.
 
-It aims to provide practical resources for designers, students,
-and developers who want to create better digital experiences.
+## Design guidance
+1. Keep labels visible when a field contains a value.
+2. Do not use placeholder text as the only label.
+3. Explain expected formats before users make mistakes.
+4. Place error messages close to the relevant field.
+5. Describe how to fix an error, not just that an error occurred.
+6. Preserve entered information when validation fails.
+7. Ensure fields can be reached and understood with a keyboard.
 
-## What you'll find
-
-- UI component design references
-- Button and form design patterns
-- Typography guidelines
-- Colour and contrast guidance
-- Accessibility recommendations
-- Reusable design resources
-
-## Project Structure
-
-- components/ — UI component references
-- design-guidelines/ — Design and accessibility guidelines
-- assets/ — Original visual resources
-
-## Who is this for?
-
-- UI/UX designers
-- Design students
-- Developers
-- Open-source contributors
-
-## Licence
-
-This project is licensed under the MIT Licence.
-
-## Contributions
-
-Contributions, suggestions, and improvements are welcome.
-Please read CONTRIBUTING.md before contributing.
+## Example
+**Email address**  
+Hint: Use the address associated with your account.  
+Error: Enter an email address in the format name@example.com.
