@@ -20,6 +20,13 @@ OpenUX Kit is a design-focused initiative to make digital interfaces more usable
 
 ## Who is this for?
 UI/UX designers, design students, developers, and open-source contributors.
+## First Design Contribution
+
+### Accessible Button System
+
+A visual reference covering button hierarchy, interaction states, sizing, and accessibility.
+
+![OpenUX Kit Button System](button-system-preview.png
 
 ## Licence
 This project is licensed under the MIT Licence.
